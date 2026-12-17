@@ -1,0 +1,296 @@
+/* Paleta: Gruber Darker + sage (mesma do meu rice) */
+:root {
+  --bg: #222222;
+  --surface: #262626;
+  --surface-2: #2a2a2a;
+  --texto: #BCC4C9;
+  --texto-forte: #FEFEFE;
+  --sage: #6F9C7F;
+  --accent: #425E4C;
+  --borda: #0B0D0F;
+  --dim: #80899C;
+  --amarelo: #FFDD33;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.logo,
+.topo nav,
+.secao h2,
+.stack-title,
+.stack-group h4,
+.stack li,
+.links,
+.status,
+.botao,
+footer,
+code {
+  font-family: "Fira Code", monospace;
+}
+
+a {
+  color: var(--sage);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--amarelo);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--amarelo);
+  outline-offset: 3px;
+}
+
+/* topo */
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+  position: sticky;
+  top: 0;
+  background: var(--bg);
+  z-index: 10;
+  border-bottom: 1px solid var(--surface-2);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--texto-forte);
+}
+
+.topo nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.topo nav a {
+  color: var(--texto);
+  font-size: 0.9rem;
+}
+
+.topo nav a:hover {
+  color: var(--sage);
+}
+
+.acoes {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.botao {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border: 1px solid var(--sage);
+  color: var(--sage);
+  font-size: 0.9rem;
+  transition: background 0.15s, color 0.15s;
+}
+
+.botao:hover {
+  background: var(--sage);
+  color: var(--bg);
+}
+
+.botao.primario {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--texto-forte);
+}
+
+.botao.primario:hover {
+  background: var(--sage);
+  border-color: var(--sage);
+  color: var(--bg);
+}
+
+/* seções */
+.secao {
+  padding: 3.5rem 0;
+  border-top: 1px solid var(--surface-2);
+  scroll-margin-top: 6rem;
+}
+
+.secao h2 {
+  color: var(--texto-forte);
+  font-size: 1.4rem;
+  margin-bottom: 2rem;
+}
+
+.num {
+  color: var(--sage);
+  font-size: 1rem;
+  margin-right: 0.5rem;
+}
+
+.sobre-corpo p {
+  max-width: 46rem;
+  margin-bottom: 1.2rem;
+}
+
+.stack-title {
+  color: var(--texto-forte);
+  font-size: 1.05rem;
+  margin: 1.6rem 0 1rem;
+}
+
+.stack-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 1.25rem 1.5rem;
+}
+
+.stack-group h4 {
+  color: var(--sage);
+  font-size: 0.9rem;
+  margin-bottom: 0.6rem;
+}
+
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  list-style: none;
+  margin-top: 0;
+}
+
+.stack li {
+  background: var(--surface-2);
+  color: var(--texto);
+  padding: 0.3rem 0.8rem;
+  font-size: 0.85rem;
+  border-left: 3px solid var(--sage);
+}
+
+/* projetos */
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 1.2rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--borda);
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s, border-color 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+}
+
+.card-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.8rem;
+}
+
+.icone {
+  color: var(--sage);
+  font-size: 1.4rem;
+}
+
+.links {
+  display: flex;
+  gap: 0.9rem;
+  font-size: 0.85rem;
+}
+
+.status {
+  color: var(--dim);
+  font-size: 0.7rem;
+  line-height: 1.4;
+  max-width: 14rem;
+  text-align: right;
+}
+
+.card h3 {
+  color: var(--texto-forte);
+  font-size: 1.1rem;
+  margin-bottom: 0.7rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  flex-grow: 1;
+}
+
+/* contato */
+.contato {
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.contato h2 {
+  margin-bottom: 1.2rem;
+}
+
+.contato-texto {
+  max-width: 36rem;
+  margin: 0 auto;
+}
+
+.contato .acoes {
+  justify-content: center;
+}
+
+/* rodapé */
+footer {
+  border-top: 1px solid var(--surface-2);
+  padding: 1.5rem 0;
+  text-align: center;
+  color: var(--dim);
+  font-size: 0.8rem;
+}
+
+/* mobile */
+@media (max-width: 600px) {
+  .topo nav {
+    gap: 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+}
